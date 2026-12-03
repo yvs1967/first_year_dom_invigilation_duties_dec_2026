@@ -1,0 +1,1984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVNIT End Sem Invigilation Duty Chart | Odd Semester Examination • Nov – Dec 2026</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom Scrollbar & Clean Print Stylesheet */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      .print-card {
+        break-inside: avoid;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-950">
+
+  <!-- Toast Notification Stack -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none no-print"></div>
+
+  <!-- =====================================================================
+       STICKY GLASSMORPHISM HEADER
+  ====================================================================== -->
+  <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/90 sticky top-0 z-30 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center shadow-sm shrink-0">
+          <svg class="w-5 h-5 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight leading-tight">
+              End Sem Invigilation Duty Chart
+            </h1>
+            <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200/80">
+              Dept. of Mathematics • SVNIT Surat
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 font-medium mt-0.5">
+            Odd Semester Examination • Nov – Dec 2026
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button
+          onclick="openOfficeModal()"
+          class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition cursor-pointer"
+          title="View or Edit Coordinator Office Rooms"
+        >
+          <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+          </svg>
+          <span class="hidden sm:inline">Coordinator Offices</span>
+          <span class="sm:hidden">Offices</span>
+        </button>
+
+        <button
+          onclick="window.print()"
+          class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-700 bg-white hover:bg-slate-50 border border-slate-300 rounded-xl transition cursor-pointer"
+          title="Print Duty Slip"
+        >
+          <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>Print Duty Slip</span>
+        </button>
+
+        <button
+          onclick="openAdminModal()"
+          class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-xs transition cursor-pointer"
+          title="Edit Duty Columns & Export Updated index.html"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+          </svg>
+          <span>Manage / Edit Chart</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER
+  ====================================================================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- Mode Switcher + Personnel Selector Card -->
+    <section class="bg-white rounded-2xl shadow-xs border border-slate-200/90 p-5 sm:p-6 no-print">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-slate-100">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-900">Invigilation Lookup & Master Schedule</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
+            Select your name or code to view your personalized duty slip, or browse all 15 exam columns.
+          </p>
+        </div>
+
+        <!-- View Toggle Tabs -->
+        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 self-start">
+          <button
+            id="tab-individual"
+            onclick="switchView('individual')"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-900 shadow-xs"
+          >
+            My Duties (Individual)
+          </button>
+          <button
+            id="tab-master"
+            onclick="switchView('master')"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-600 hover:text-slate-900"
+          >
+            Full Master Schedule (All 15 Exams)
+          </button>
+        </div>
+      </div>
+
+      <!-- Dual Selector: Autocomplete Search + Grouped Dropdown -->
+      <div id="individual-controls" class="pt-5 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-end">
+          <!-- Searchable Combobox -->
+          <div class="md:col-span-7 relative" id="search-wrapper">
+            <label for="person-search" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              1. Search by Name or Abbreviation
+            </label>
+            <div class="relative flex items-center">
+              <span class="absolute left-3.5 text-slate-400 pointer-events-none">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+                </svg>
+              </span>
+              <input
+                id="person-search"
+                type="text"
+                autocomplete="off"
+                placeholder="Type name or code (e.g., NA, Neeru Adlakha, YVS, GSC, DAT)..."
+                class="w-full pl-10 pr-20 py-3 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:bg-white transition"
+              />
+              <button
+                id="clear-search-btn"
+                onclick="clearSelection()"
+                class="hidden absolute right-2.5 px-2.5 py-1 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-slate-200/80 hover:bg-slate-200 rounded-lg transition cursor-pointer"
+              >
+                Clear
+              </button>
+            </div>
+            <!-- Autocomplete Dropdown -->
+            <div
+              id="search-dropdown"
+              class="hidden absolute left-0 right-0 mt-1.5 bg-white border border-slate-200 rounded-xl shadow-xl max-h-72 overflow-y-auto z-40 divide-y divide-slate-100"
+            ></div>
+          </div>
+
+          <!-- Grouped Select Dropdown -->
+          <div class="md:col-span-5">
+            <label for="person-select" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              2. Or Select from Directory (71 Personnel)
+            </label>
+            <select
+              id="person-select"
+              onchange="if(this.value) selectPerson(this.value)"
+              class="w-full px-3.5 py-3 bg-slate-50 border border-slate-300 rounded-xl text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 focus:bg-white transition cursor-pointer"
+            ></select>
+          </div>
+        </div>
+
+        <!-- Quick-Select Chips -->
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <span class="text-xs font-semibold text-slate-400">Quick select:</span>
+          <button onclick="selectPerson('NA')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 font-medium border border-slate-200/70 transition cursor-pointer"><span class="font-mono font-bold">NA</span> • Prof. Neeru Adlakha</button>
+          <button onclick="selectPerson('AKS')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 font-medium border border-slate-200/70 transition cursor-pointer"><span class="font-mono font-bold">AKS</span> • Prof. A. K. Shukla</button>
+          <button onclick="selectPerson('YVS')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 font-medium border border-slate-200/70 transition cursor-pointer"><span class="font-mono font-bold">YVS</span> • Yerrapati Venkata Subbaiah</button>
+          <button onclick="selectPerson('GSC')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 font-medium border border-slate-200/70 transition cursor-pointer"><span class="font-mono font-bold">GSC</span> • Gannamaneni Sai Charan</button>
+          <button onclick="selectPerson('VJ')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 font-medium border border-slate-200/70 transition cursor-pointer"><span class="font-mono font-bold">VJ</span> • Dr. Vaishnavi Jariwala (TA)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW A: INDIVIDUAL DUTY VIEW
+    ==================================================================== -->
+    <div id="individual-view-container" class="space-y-6">
+      <!-- Empty Prompt State -->
+      <section id="empty-state" class="bg-white rounded-2xl border border-dashed border-slate-300 p-8 sm:p-12 text-center no-print">
+        <div class="w-12 h-12 mx-auto rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-3.5">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+        </div>
+        <h3 class="text-base sm:text-lg font-bold text-slate-900">Select Your Name or Code Above</h3>
+        <p class="text-sm text-slate-500 max-w-lg mx-auto mt-1.5">
+          View your exact invigilation dates, morning/afternoon session timings, <strong>Department for Duty</strong>, <strong>Specific Subject Code</strong>, Course Coordinator office address, and co-invigilators.
+        </p>
+      </section>
+
+      <!-- Selected Person Results -->
+      <section id="results-section" class="hidden space-y-6">
+        <!-- Print-Only Official Header -->
+        <div class="hidden print-only border-b-2 border-slate-900 pb-4 mb-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h1 class="text-xl font-extrabold text-slate-900">Sardar Vallabhbhai National Institute of Technology, Surat</h1>
+              <p class="text-sm font-semibold text-slate-700">Department of Mathematics • End Sem Invigilation Duty Chart (Odd Semester Examination • Nov – Dec 2026)</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-800 font-bold mt-2" id="print-subtitle"></p>
+        </div>
+
+        <!-- Profile & Summary Banner -->
+        <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-7 shadow-sm print-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white/10 text-indigo-300 text-xs font-semibold tracking-wide mb-2">
+                <span id="summary-abbr" class="font-mono font-bold text-white">NA</span>
+                <span>•</span>
+                <span id="summary-role">Faculty</span>
+              </div>
+              <h2 id="summary-name" class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                Prof. Neeru Adlakha
+              </h2>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2.5 no-print">
+              <button
+                onclick="copyScheduleSummary()"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                </svg>
+                <span>Copy Text Summary</span>
+              </button>
+
+              <button
+                onclick="window.print()"
+                class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-xs sm:text-sm font-bold shadow-xs transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                </svg>
+                <span>Print Duty Slip</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Key Metrics Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-5 border-t border-white/10">
+            <div class="bg-white/5 rounded-xl p-3.5 border border-white/10">
+              <p class="text-xs text-slate-400 font-medium">Total Assigned Duties</p>
+              <p id="metric-total" class="text-2xl font-extrabold mt-0.5 text-white">0</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-3.5 border border-white/10">
+              <p class="text-xs text-slate-400 font-medium">Departments Covered</p>
+              <p id="metric-depts" class="text-sm sm:text-base font-bold mt-1 text-indigo-300">—</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-3.5 border border-white/10">
+              <p class="text-xs text-slate-400 font-medium">Exam Dates</p>
+              <p id="metric-dates" class="text-xs sm:text-sm font-semibold mt-1 text-emerald-300">—</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assigned Duty Cards -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">Assigned Invigilation Duties</h3>
+            <span id="duty-count-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800">
+              0 Duties
+            </span>
+          </div>
+          <div id="duties-list" class="grid grid-cols-1 gap-4"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         VIEW B: FULL MASTER SCHEDULE (ALL EXAMS)
+    ==================================================================== -->
+    <section id="master-view-container" class="hidden space-y-5">
+      <!-- Filter Bar -->
+      <div class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 space-y-4 no-print">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-base font-bold text-slate-900">Master Examination Duty Chart (All 15 Columns)</h3>
+            <p class="text-xs text-slate-500">Filter by examination date, department, or subject/invigilator keyword.</p>
+          </div>
+          <div class="w-full sm:w-64">
+            <input
+              id="master-keyword-filter"
+              type="text"
+              oninput="renderMasterSchedule()"
+              placeholder="Filter subject, coordinator, code..."
+              class="w-full px-3.5 py-2 bg-slate-50 border border-slate-300 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-slate-100">
+          <!-- Date Pills -->
+          <div class="flex flex-wrap items-center gap-1.5" id="date-filter-pills">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">Date:</span>
+            <button onclick="setMasterDateFilter('ALL')" data-date="ALL" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-900 text-white cursor-pointer">All Dates</button>
+            <button onclick="setMasterDateFilter('07.12.2026')" data-date="07.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">07.12.2026 (Mon)</button>
+            <button onclick="setMasterDateFilter('09.12.2026')" data-date="09.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">09.12.2026 (Wed)</button>
+            <button onclick="setMasterDateFilter('11.12.2026')" data-date="11.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">11.12.2026 (Fri)</button>
+            <button onclick="setMasterDateFilter('14.12.2026')" data-date="14.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">14.12.2026 (Mon)</button>
+            <button onclick="setMasterDateFilter('16.12.2026')" data-date="16.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">16.12.2026 (Wed)</button>
+            <button onclick="setMasterDateFilter('18.12.2026')" data-date="18.12.2026" class="date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">18.12.2026 (Fri)</button>
+          </div>
+
+          <!-- Department Pills -->
+          <div class="flex flex-wrap items-center gap-1.5" id="dept-filter-pills">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mr-1">Dept:</span>
+            <button onclick="setMasterDeptFilter('ALL')" data-dept="ALL" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-indigo-600 text-white cursor-pointer">All Depts</button>
+            <button onclick="setMasterDeptFilter('DoM')" data-dept="DoM" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoM</button>
+            <button onclick="setMasterDeptFilter('DoCSE')" data-dept="DoCSE" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoCSE</button>
+            <button onclick="setMasterDeptFilter('DoAI')" data-dept="DoAI" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoAI</button>
+            <button onclick="setMasterDeptFilter('DoHSS')" data-dept="DoHSS" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoHSS</button>
+            <button onclick="setMasterDeptFilter('DoChE')" data-dept="DoChE" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoChE</button>
+            <button onclick="setMasterDeptFilter('DoEE')" data-dept="DoEE" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoEE</button>
+            <button onclick="setMasterDeptFilter('DoC')" data-dept="DoC" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoC</button>
+            <button onclick="setMasterDeptFilter('DoCE')" data-dept="DoCE" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoCE</button>
+            <button onclick="setMasterDeptFilter('DoECE')" data-dept="DoECE" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoECE</button>
+            <button onclick="setMasterDeptFilter('DoME')" data-dept="DoME" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoME</button>
+            <button onclick="setMasterDeptFilter('DoP')" data-dept="DoP" class="dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">DoP</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between">
+        <p id="master-result-count" class="text-xs sm:text-sm font-semibold text-slate-600">Showing 15 exam slots</p>
+      </div>
+
+      <div id="master-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- ===================================================================
+         OFFICIAL CHART FOOTER NOTICES
+    ==================================================================== -->
+    <section class="bg-amber-50/80 border border-amber-200/90 rounded-2xl p-4 sm:p-5 text-xs sm:text-sm text-amber-950 space-y-1.5 print-card">
+      <p class="font-bold flex items-center gap-1.5 text-amber-900">
+        <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        Official Invigilation Instructions (Odd Semester Examination • Nov – Dec 2026)
+      </p>
+      <ul class="space-y-1 pl-1 font-medium text-amber-900/90">
+        <li>* All course-coordinators must be present during examination in respective rooms.</li>
+        <li>* All Teaching Assistants must be present except class hours.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-5 mt-10 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>Department of Mathematics, SVNIT Surat • End Sem Invigilation Duty Chart (Odd Semester Examination • Nov – Dec 2026)</p>
+      <p>Static Single-Page App • GitHub Pages Ready</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: COORDINATOR OFFICE ADDRESSES DIRECTORY
+  ====================================================================== -->
+  <div id="office-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Course Coordinator Office Directory</h3>
+          <p class="text-xs text-slate-500">Customize specific cabin/room numbers for any course coordinator.</p>
+        </div>
+        <button onclick="closeOfficeModal()" class="p-2 text-slate-400 hover:text-slate-700 rounded-xl hover:bg-slate-200/70 transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="office-list-body" class="overflow-y-auto p-5 space-y-3 flex-1"></div>
+
+      <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between gap-3">
+        <button onclick="resetOffices()" class="px-3 py-2 text-xs font-semibold text-rose-600 hover:bg-rose-50 rounded-xl border border-rose-200 transition cursor-pointer">
+          Reset Default Addresses
+        </button>
+        <button onclick="saveOfficesFromModal()" class="px-4 py-2 text-xs sm:text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl transition cursor-pointer">
+          Save Office Addresses
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: MANAGE / EDIT CHART & GITHUB PAGES EXPORT
+  ====================================================================== -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">Manage Duty Chart & Export for GitHub Pages</h3>
+          <p class="text-xs text-slate-500">Edit any of the 15 exam columns or add new slots, then download the updated <code class="font-mono text-indigo-600">index.html</code>.</p>
+        </div>
+        <button onclick="closeAdminModal()" class="p-2 text-slate-400 hover:text-slate-700 rounded-xl hover:bg-slate-200/70 transition cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="overflow-y-auto p-6 space-y-6 flex-1">
+        <!-- Quick Add Column Form -->
+        <div class="bg-indigo-50/60 border border-indigo-100 rounded-2xl p-4 sm:p-5">
+          <h4 class="text-sm font-bold text-indigo-950 mb-3">Add New Duty Column</h4>
+          <form id="add-duty-form" onsubmit="handleAddDuty(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Date (DD.MM.YYYY) *</label>
+              <input type="text" id="form-date" required placeholder="e.g. 04.12.2026" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Day *</label>
+              <input type="text" id="form-day" required placeholder="e.g. Friday" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Session *</label>
+              <select id="form-session" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm">
+                <option value="Morning">Morning (09:15 a.m. to 12:15 p.m.)</option>
+                <option value="Afternoon">Afternoon (02:30 p.m. to 05:30 p.m.)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Department Code *</label>
+              <input type="text" id="form-dept-code" required placeholder="e.g. DoM" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Department Full Name *</label>
+              <input type="text" id="form-dept-name" required placeholder="e.g. Department of Mathematics (DoM)" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Specific Subject Code *</label>
+              <input type="text" id="form-subject" required placeholder="e.g. MA 503" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-mono" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Coordinator Code *</label>
+              <select id="form-coord" required class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm"></select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Assigned Invigilator Codes (comma-separated) *</label>
+              <input type="text" id="form-invig" required placeholder="e.g. NA, JAY, RAD, CN" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-mono" />
+            </div>
+            <div class="sm:col-span-2 lg:col-span-3 flex justify-end pt-1">
+              <button type="submit" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold rounded-xl transition cursor-pointer">
+                + Add Duty Column
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Raw JSON Editor -->
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <label for="json-editor" class="text-sm font-bold text-slate-800">
+              Schedule JSON Data (<span id="admin-slot-count">15</span> Slots)
+            </label>
+            <div class="flex items-center gap-2">
+              <button onclick="resetToDefaultSchedule()" class="px-2.5 py-1 text-xs font-semibold text-rose-600 hover:bg-rose-50 rounded-lg border border-rose-200 transition cursor-pointer">
+                Reset Original 15 CSV Slots
+              </button>
+              <button onclick="applyJsonEditorChanges()" class="px-3 py-1 text-xs font-bold text-white bg-slate-800 hover:bg-slate-900 rounded-lg transition cursor-pointer">
+                Apply JSON Changes
+              </button>
+            </div>
+          </div>
+          <textarea
+            id="json-editor"
+            rows="11"
+            class="w-full font-mono text-xs bg-slate-900 text-emerald-300 p-4 rounded-xl border border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          ></textarea>
+        </div>
+      </div>
+
+      <!-- Download Updated index.html -->
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-xs text-slate-500">
+          Downloads a self-contained <code class="font-mono">index.html</code> with your latest edits baked in for GitHub Pages.
+        </p>
+        <button
+          onclick="downloadUpdatedHtml()"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold rounded-xl shadow-xs transition cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Download Updated index.html</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       EMBEDDED DATA & APPLICATION LOGIC
+  ====================================================================== -->
+  <script id="embedded-app-data">
+    /**
+     * 1. COMPLETE PERSONNEL DIRECTORY (71 Codes)
+     */
+    const PERSONNEL = {
+      "AKS": {
+            "name": "Prof. A. K. Shukla",
+            "role": "Faculty"
+      },
+      "PU": {
+            "name": "Patel Utsavkumar",
+            "role": "Ph.D. Scholar"
+      },
+      "VHP": {
+            "name": "Prof. Vikas Pradhan",
+            "role": "Faculty"
+      },
+      "PLK": {
+            "name": "Palika Prabhakar",
+            "role": "Ph.D. Scholar"
+      },
+      "FOV": {
+            "name": "Foram Vinchhi",
+            "role": "Ph.D. Scholar"
+      },
+      "SK": {
+            "name": "Prof. Sushil Kumar",
+            "role": "Faculty"
+      },
+      "KRV": {
+            "name": "Kruti Vayeda",
+            "role": "Ph.D. Scholar"
+      },
+      "JMD": {
+            "name": "Dr. Jayesh M. Dhodiya",
+            "role": "Faculty"
+      },
+      "DID": {
+            "name": "Divyanshu Dutt",
+            "role": "Ph.D. Scholar"
+      },
+      "RKM": {
+            "name": "Dr. Ramakanta Meher",
+            "role": "Faculty"
+      },
+      "PRI": {
+            "name": "Princekumar Patel",
+            "role": "Ph.D. Scholar"
+      },
+      "RKJ": {
+            "name": "Dr. Ranjan Kumar Jana",
+            "role": "Faculty"
+      },
+      "THG": {
+            "name": "Theophilus Gera",
+            "role": "Ph.D. Scholar"
+      },
+      "TRS": {
+            "name": "Dr. Twinkle R. Singh",
+            "role": "Faculty"
+      },
+      "DAT": {
+            "name": "Dattaviben Padhiyar",
+            "role": "Ph.D. Scholar"
+      },
+      "UK": {
+            "name": "Dr. Urvashi Kaushal",
+            "role": "Faculty"
+      },
+      "GSC": {
+            "name": "Gannamaneni Sai Charan",
+            "role": "Ph.D. Scholar"
+      },
+      "IPT": {
+            "name": "Dr. Indira P. Tripathi",
+            "role": "Faculty"
+      },
+      "SM": {
+            "name": "Sanjul Mishra",
+            "role": "Ph.D. Scholar"
+      },
+      "SKS": {
+            "name": "Dr Shailesh Kumar Srivastava",
+            "role": "Faculty"
+      },
+      "BHS": {
+            "name": "Bhavika Shinde",
+            "role": "Ph.D. Scholar"
+      },
+      "SY": {
+            "name": "Dr. Saroj Yadav",
+            "role": "Faculty"
+      },
+      "UDV": {
+            "name": "Upasnaben Dilubhai Vala",
+            "role": "Ph.D. Scholar"
+      },
+      "SSS": {
+            "name": "Dr. Sudeep Singh Sanga",
+            "role": "Faculty"
+      },
+      "NED": {
+            "name": "Nevya Dasari",
+            "role": "Ph.D. Scholar"
+      },
+      "RK Maurya": {
+            "name": "Dr. Raj Kamal Maurya",
+            "role": "Faculty"
+      },
+      "MPA": {
+            "name": "Majethiya Priyanka Anilkumar",
+            "role": "Ph.D. Scholar"
+      },
+      "AS": {
+            "name": "Dr. Amit Sharma",
+            "role": "Faculty"
+      },
+      "NK": {
+            "name": "Niyati Kariya",
+            "role": "Ph.D. Scholar"
+      },
+      "SG": {
+            "name": "Dr. Sourav Gupta",
+            "role": "Faculty"
+      },
+      "TSL": {
+            "name": "Thacker Soniya Laxmidas",
+            "role": "Ph.D. Scholar"
+      },
+      "SB": {
+            "name": "Dr. Shivam Bajpeyi",
+            "role": "Faculty"
+      },
+      "PAN": {
+            "name": "Panchal Vijaykumar",
+            "role": "Ph.D. Scholar"
+      },
+      "MP": {
+            "name": "Dr. Mihir Panchal (TA)",
+            "role": "Teaching Assistant"
+      },
+      "ZN": {
+            "name": "Zapadiya Nileshkumar",
+            "role": "Ph.D. Scholar"
+      },
+      "GT": {
+            "name": "Dr. Gomti Tailor (TA)",
+            "role": "Teaching Assistant"
+      },
+      "DPM": {
+            "name": "Dave Pinakin Mahendrabhai",
+            "role": "Ph.D. Scholar"
+      },
+      "AV": {
+            "name": "Dr. Archana Varsoliwala (TA)",
+            "role": "Teaching Assistant"
+      },
+      "GSY": {
+            "name": "Gaoli Shubham Yadaorao",
+            "role": "Ph.D. Scholar"
+      },
+      "VJ": {
+            "name": "Dr. Vaishnavi Jariwala (TA)",
+            "role": "Teaching Assistant"
+      },
+      "JAY": {
+            "name": "Jaydip Ramajibhai Chauhan",
+            "role": "Ph.D. Scholar"
+      },
+      "MS": {
+            "name": "Dr. Mohit Singhal (TA)",
+            "role": "Teaching Assistant"
+      },
+      "RAD": {
+            "name": "Radadiya Hardikkumar",
+            "role": "Ph.D. Scholar"
+      },
+      "SWS": {
+            "name": "Dr. Sunil Wazir Singh (TA)",
+            "role": "Teaching Assistant"
+      },
+      "CN": {
+            "name": "Chaudhary Nikitaben",
+            "role": "Ph.D. Scholar"
+      },
+      "PAV": {
+            "name": "Patel Pavan Keshavlal",
+            "role": "Ph.D. Scholar"
+      },
+      "MUS": {
+            "name": "Muskaan Saini",
+            "role": "Ph.D. Scholar"
+      },
+      "SAM": {
+            "name": "Samiksha Mahajan",
+            "role": "Ph.D. Scholar"
+      },
+      "MIH": {
+            "name": "Majithiya Harsh",
+            "role": "Ph.D. Scholar"
+      },
+      "SAG": {
+            "name": "Sagarkumar Gajera",
+            "role": "Ph.D. Scholar"
+      },
+      "YVS": {
+            "name": "Yerrapati Venkata Subbaiah",
+            "role": "Ph.D. Scholar"
+      },
+      "KIR": {
+            "name": "Kiran Dhirawat",
+            "role": "Ph.D. Scholar"
+      },
+      "SS": {
+            "name": "Sagar Saini",
+            "role": "Ph.D. Scholar"
+      },
+      "MAN": {
+            "name": "Mansi Ghanshyambhai Bodar",
+            "role": "Ph.D. Scholar"
+      },
+      "JBK": {
+            "name": "Jadav Bansri Kishor",
+            "role": "Ph.D. Scholar"
+      },
+      "SHI": {
+            "name": "Shivaniben Kaushikbhai Luhar",
+            "role": "Ph.D. Scholar"
+      },
+      "DT": {
+            "name": "Dushyant",
+            "role": "Ph.D. Scholar"
+      },
+      "RAV": {
+            "name": "Ravi Shankar Prasad",
+            "role": "Ph.D. Scholar"
+      },
+      "CPA": {
+            "name": "Chaudhari Payalben Ashishbhai",
+            "role": "Ph.D. Scholar"
+      },
+      "EKA": {
+            "name": "Ekata Jain",
+            "role": "Ph.D. Scholar"
+      },
+      "DKA": {
+            "name": "Daka Krishnakumari Ambalal",
+            "role": "Ph.D. Scholar"
+      },
+      "PRP": {
+            "name": "Preeti Pant",
+            "role": "Ph.D. Scholar"
+      },
+      "ST": {
+            "name": "Sumit",
+            "role": "Ph.D. Scholar"
+      },
+      "BH": {
+            "name": "Bapoliya Hartikkumar",
+            "role": "Ph.D. Scholar"
+      },
+      "RK": {
+            "name": "RajKumar",
+            "role": "Ph.D. Scholar"
+      },
+      "AM": {
+            "name": "Anil Maurya",
+            "role": "Ph.D. Scholar"
+      },
+      "VR": {
+            "name": "Vankudothu Ramesh",
+            "role": "Ph.D. Scholar"
+      },
+      "JNK": {
+            "name": "Joshi Nikunj Kiritbhai",
+            "role": "Ph.D. Scholar"
+      },
+      "TH": {
+            "name": "Thakkar Harsh",
+            "role": "Ph.D. Scholar"
+      },
+      "VV": {
+            "name": "Varsha Verma",
+            "role": "Ph.D. Scholar"
+      },
+      "NA": {
+            "name": "Prof. Neeru Adlakha",
+            "role": "Faculty"
+      }
+};
+
+    // Alias mapping (e.g. "W" -> "VV")
+    const ALIAS_MAP = {
+      "W": "VV"
+};
+
+    /**
+     * 2. CONFIGURABLE COORDINATOR OFFICE DIRECTORY
+     */
+    const DEFAULT_OFFICE_DIRECTORY = {
+      "AKS": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "VHP": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SK": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "JMD": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "RKM": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "RKJ": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "TRS": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "UK": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "IPT": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SKS": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SY": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SSS": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "RK Maurya": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "AS": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SG": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "SB": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007",
+      "NA": "Faculty Cabin, Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007"
+};
+
+    /**
+     * 3. COMPLETE 15-SLOT INVIGILATION DUTY SCHEDULE
+     */
+    const DEFAULT_SCHEDULE = [
+      {
+            "id": "slot-1",
+            "date": "07.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoM",
+            "deptName": "Department of Mathematics (DoM)",
+            "subjectCode": "MA 127 / MA 103",
+            "coordinator": "SG",
+            "invigilators": [
+                  "SG",
+                  "VJ",
+                  "MS",
+                  "SWS",
+                  "PAV",
+                  "SAM",
+                  "SAG",
+                  "VV"
+            ]
+      },
+      {
+            "id": "slot-2",
+            "date": "07.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoCSE",
+            "deptName": "Department of Computer Science & Engineering (DoCSE)",
+            "subjectCode": "MA 105",
+            "coordinator": "IPT",
+            "invigilators": [
+                  "IPT",
+                  "MP",
+                  "KIR",
+                  "MAN",
+                  "RAV",
+                  "EKA",
+                  "PRP",
+                  "BH",
+                  "AM",
+                  "TH"
+            ]
+      },
+      {
+            "id": "slot-3",
+            "date": "07.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoAI",
+            "deptName": "Department of Artificial Intelligence (DoAI)",
+            "subjectCode": "MA 105",
+            "coordinator": "IPT",
+            "invigilators": [
+                  "IPT",
+                  "GT",
+                  "JNK",
+                  "PU",
+                  "PLK",
+                  "FOV",
+                  "KRV",
+                  "DID",
+                  "PRI",
+                  "VR"
+            ]
+      },
+      {
+            "id": "slot-4",
+            "date": "07.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoAI",
+            "deptName": "Department of Artificial Intelligence (DoAI)",
+            "subjectCode": "MA 105 (IGP)",
+            "coordinator": "SK",
+            "invigilators": [
+                  "SK",
+                  "AV",
+                  "THG",
+                  "DAT",
+                  "GSC",
+                  "SM",
+                  "UDV",
+                  "RK"
+            ]
+      },
+      {
+            "id": "slot-5",
+            "date": "09.12.2026",
+            "day": "Wednesday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoHSS",
+            "deptName": "Department of Humanities & Social Sciences (DoHSS)",
+            "subjectCode": "HS 110",
+            "coordinator": "UK",
+            "invigilators": [
+                  "UK",
+                  "MP",
+                  "GT",
+                  "AV",
+                  "VJ",
+                  "MS",
+                  "SWS",
+                  "ST"
+            ]
+      },
+      {
+            "id": "slot-6",
+            "date": "11.12.2026",
+            "day": "Friday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoM",
+            "deptName": "Department of Mathematics (DoM)",
+            "subjectCode": "MA 131 / MA 131",
+            "coordinator": "SK",
+            "invigilators": [
+                  "SK",
+                  "MP",
+                  "GT",
+                  "AV",
+                  "NED",
+                  "MPA",
+                  "NK",
+                  "DKA"
+            ]
+      },
+      {
+            "id": "slot-7",
+            "date": "11.12.2026",
+            "day": "Friday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoChE",
+            "deptName": "DoChE",
+            "subjectCode": "MA 107",
+            "coordinator": "NA",
+            "invigilators": [
+                  "NA",
+                  "VJ",
+                  "MS",
+                  "SWS",
+                  "TSL",
+                  "PAN",
+                  "ZN",
+                  "DPM",
+                  "GSY",
+                  "CPA"
+            ]
+      },
+      {
+            "id": "slot-8",
+            "date": "14.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoM",
+            "deptName": "Department of Mathematics (DoM)",
+            "subjectCode": "MA 125 / MA 101",
+            "coordinator": "AKS",
+            "invigilators": [
+                  "AKS",
+                  "AV",
+                  "VJ",
+                  "MS",
+                  "JAY",
+                  "RAD",
+                  "CN"
+            ]
+      },
+      {
+            "id": "slot-9",
+            "date": "14.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoEE",
+            "deptName": "Department of Electrical Engineering (DoEE)",
+            "subjectCode": "MA 113",
+            "coordinator": "SSS",
+            "invigilators": [
+                  "SSS",
+                  "GT",
+                  "MUS",
+                  "MIH",
+                  "YVS",
+                  "SS",
+                  "JBK",
+                  "DT",
+                  "CPA",
+                  "DKA",
+                  "ST"
+            ]
+      },
+      {
+            "id": "slot-10",
+            "date": "14.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoC",
+            "deptName": "Department of Chemistry (DoC)",
+            "subjectCode": "MA 121",
+            "coordinator": "RK Maurya",
+            "invigilators": [
+                  "RK Maurya",
+                  "SWS",
+                  "PAV",
+                  "SAM",
+                  "SAG",
+                  "RK",
+                  "VR",
+                  "TH",
+                  "VV"
+            ]
+      },
+      {
+            "id": "slot-11",
+            "date": "14.12.2026",
+            "day": "Monday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoAI",
+            "deptName": "Department of Artificial Intelligence (DoAI)",
+            "subjectCode": "MA 129 (IGP)",
+            "coordinator": "SB",
+            "invigilators": [
+                  "SB",
+                  "MP",
+                  "KIR",
+                  "MAN",
+                  "RAV",
+                  "EKA",
+                  "PRP"
+            ]
+      },
+      {
+            "id": "slot-12",
+            "date": "16.12.2026",
+            "day": "Wednesday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoCE",
+            "deptName": "Department of Civil Engineering (DoCE)",
+            "subjectCode": "MA 109",
+            "coordinator": "SB",
+            "invigilators": [
+                  "SB",
+                  "MP",
+                  "GT",
+                  "BH",
+                  "AM",
+                  "JNK",
+                  "PU",
+                  "PLK"
+            ]
+      },
+      {
+            "id": "slot-13",
+            "date": "16.12.2026",
+            "day": "Wednesday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoECE",
+            "deptName": "Department of Electronics Engineering (DoECE)",
+            "subjectCode": "MA 117 / MA 117",
+            "coordinator": "SSS",
+            "invigilators": [
+                  "SSS",
+                  "AV",
+                  "VJ",
+                  "MS",
+                  "SWS",
+                  "FOV",
+                  "KRV",
+                  "DID",
+                  "PRI",
+                  "THG",
+                  "DAT",
+                  "GSC",
+                  "SM"
+            ]
+      },
+      {
+            "id": "slot-14",
+            "date": "18.12.2026",
+            "day": "Friday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoME",
+            "deptName": "Department of Mechanical Engineering (DoME)",
+            "subjectCode": "MA 117",
+            "coordinator": "SKS",
+            "invigilators": [
+                  "SKS",
+                  "MP",
+                  "GT",
+                  "AV",
+                  "VJ",
+                  "TSL",
+                  "PAN",
+                  "ZN",
+                  "DPM",
+                  "GSY",
+                  "JAY",
+                  "RAD",
+                  "CN",
+                  "MUS",
+                  "MIH",
+                  "JBK",
+                  "DT"
+            ]
+      },
+      {
+            "id": "slot-15",
+            "date": "18.12.2026",
+            "day": "Friday",
+            "session": "Morning",
+            "time": "09:30 a.m. to 12:30 p.m.",
+            "deptCode": "DoP",
+            "deptName": "Department of Physics (DoP)",
+            "subjectCode": "MA 123/ MA 123",
+            "coordinator": "TRS",
+            "invigilators": [
+                  "TRS",
+                  "MS",
+                  "SWS",
+                  "UDV",
+                  "NED",
+                  "MPA",
+                  "NK",
+                  "YVS",
+                  "SS"
+            ]
+      }
+];
+  </script>
+
+  <script>
+    // =========================================================================
+    // STATE & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const SCHEDULE_STORAGE_KEY = 'svnit_end_sem_invigilation_duty_chart_odd_semester_examination_nov_dec_2026_schedule_v1';
+    const OFFICE_STORAGE_KEY = 'svnit_end_sem_invigilation_duty_chart_odd_semester_examination_nov_dec_2026_offices_v1';
+
+    let scheduleData = loadFromStorage(SCHEDULE_STORAGE_KEY, DEFAULT_SCHEDULE);
+    let officeDirectory = loadFromStorage(OFFICE_STORAGE_KEY, DEFAULT_OFFICE_DIRECTORY);
+    let selectedCode = null;
+    let currentView = 'individual';
+    let masterDateFilter = 'ALL';
+    let masterDeptFilter = 'ALL';
+
+    function loadFromStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (raw) {
+          return JSON.parse(raw);
+        }
+      } catch (e) {
+        console.warn('localStorage unavailable, using embedded data.', e);
+      }
+      return JSON.parse(JSON.stringify(fallback));
+    }
+
+    function saveSchedule(newData) {
+      scheduleData = newData;
+      try {
+        localStorage.setItem(SCHEDULE_STORAGE_KEY, JSON.stringify(scheduleData));
+      } catch (e) {}
+    }
+
+    function saveOffices(newOffices) {
+      officeDirectory = newOffices;
+      try {
+        localStorage.setItem(OFFICE_STORAGE_KEY, JSON.stringify(officeDirectory));
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // PERSONNEL & ROLE HELPERS
+    // =========================================================================
+    function normalizeCode(code) {
+      if (!code) return '';
+      const trimmed = code.trim();
+      if (ALIAS_MAP[trimmed.toUpperCase()]) return ALIAS_MAP[trimmed.toUpperCase()];
+      if (PERSONNEL[trimmed]) return trimmed;
+      const found = Object.keys(PERSONNEL).find(k => k.toLowerCase() === trimmed.toLowerCase());
+      return found || trimmed;
+    }
+
+    function resolvePerson(code) {
+      const norm = normalizeCode(code);
+      const info = PERSONNEL[norm];
+      if (info) {
+        return {
+          code: norm,
+          name: info.name,
+          role: info.role,
+          office: officeDirectory[norm] || "Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007"
+        };
+      }
+      return {
+        code: norm,
+        name: norm,
+        role: "Personnel",
+        office: "Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007"
+      };
+    }
+
+    function getDutiesForCode(code) {
+      const target = normalizeCode(code);
+      return scheduleData.filter(slot => {
+        const isCoord = normalizeCode(slot.coordinator) === target;
+        const isInvig = (slot.invigilators || []).some(c => normalizeCode(c) === target);
+        return isCoord || isInvig;
+      });
+    }
+
+    function getDutyRoleBadge(slot, person) {
+      const isCoord = normalizeCode(slot.coordinator) === person.code;
+      if (isCoord) {
+        return {
+          label: "Course Coordinator",
+          classes: "bg-purple-100 text-purple-900 border-purple-200"
+        };
+      }
+      if (person.role === "Teaching Assistant") {
+        return {
+          label: "Teaching Assistant (Invigilator)",
+          classes: "bg-amber-100 text-amber-900 border-amber-200"
+        };
+      }
+      return {
+        label: "Invigilator",
+        classes: "bg-emerald-100 text-emerald-900 border-emerald-200"
+      };
+    }
+
+    function getDeptBadgeStyle(deptCode) {
+      switch (deptCode) {
+        case 'DoAI': return 'bg-sky-500/20 text-sky-200 border-sky-400/30';
+        case 'DoHSS': return 'bg-amber-500/20 text-amber-200 border-amber-400/30';
+        case 'DoP': return 'bg-emerald-500/20 text-emerald-200 border-emerald-400/30';
+        default: return 'bg-indigo-500/25 text-indigo-200 border-indigo-400/30';
+      }
+    }
+
+    // =========================================================================
+    // VIEW SWITCHER (INDIVIDUAL VS MASTER SCHEDULE)
+    // =========================================================================
+    function switchView(view) {
+      currentView = view;
+      const tabInd = document.getElementById('tab-individual');
+      const tabMas = document.getElementById('tab-master');
+      const indControls = document.getElementById('individual-controls');
+      const indContainer = document.getElementById('individual-view-container');
+      const masContainer = document.getElementById('master-view-container');
+
+      if (view === 'individual') {
+        tabInd.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-900 shadow-xs';
+        tabMas.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-600 hover:text-slate-900';
+        indControls.classList.remove('hidden');
+        indContainer.classList.remove('hidden');
+        masContainer.classList.add('hidden');
+      } else {
+        tabMas.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-slate-900 shadow-xs';
+        tabInd.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-600 hover:text-slate-900';
+        indControls.classList.add('hidden');
+        indContainer.classList.add('hidden');
+        masContainer.classList.remove('hidden');
+        renderMasterSchedule();
+      }
+    }
+
+    // =========================================================================
+    // DROPDOWN & AUTOCOMPLETE POPULATION
+    // =========================================================================
+    function populatePersonnelDropdown() {
+      const selectEl = document.getElementById('person-select');
+      const groups = {
+        "Faculty": [],
+        "Teaching Assistant": [],
+        "Ph.D. Scholar": []
+      };
+
+      Object.entries(PERSONNEL).forEach(([code, info]) => {
+        const count = getDutiesForCode(code).length;
+        const optHtml = `<option value="${escapeHtml(code)}">${escapeHtml(code)} — ${escapeHtml(info.name)} (${count} ${count === 1 ? 'duty' : 'duties'})</option>`;
+        if (groups[info.role]) {
+          groups[info.role].push(optHtml);
+        } else {
+          groups["Ph.D. Scholar"].push(optHtml);
+        }
+      });
+
+      selectEl.innerHTML = `
+        <option value="">-- Choose Faculty, TA, or Ph.D. Scholar --</option>
+        <optgroup label="Faculty Members (${groups["Faculty"].length})">
+          ${groups["Faculty"].join('')}
+        </optgroup>
+        <optgroup label="Teaching Assistants (${groups["Teaching Assistant"].length})">
+          ${groups["Teaching Assistant"].join('')}
+        </optgroup>
+        <optgroup label="Ph.D. Scholars (${groups["Ph.D. Scholar"].length})">
+          ${groups["Ph.D. Scholar"].join('')}
+        </optgroup>
+      `;
+
+      if (selectedCode) {
+        selectEl.value = selectedCode;
+      }
+    }
+
+    const searchInput = document.getElementById('person-search');
+    const dropdown = document.getElementById('search-dropdown');
+    const clearBtn = document.getElementById('clear-search-btn');
+
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.trim();
+      clearBtn.classList.toggle('hidden', query.length === 0);
+      renderSearchDropdown(query);
+    });
+
+    searchInput.addEventListener('focus', () => {
+      renderSearchDropdown(searchInput.value.trim());
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!document.getElementById('search-wrapper').contains(e.target)) {
+        dropdown.classList.add('hidden');
+      }
+    });
+
+    function renderSearchDropdown(query) {
+      const q = query.toLowerCase();
+      const matches = Object.entries(PERSONNEL).filter(([code, info]) => {
+        if (!q) return true;
+        return (
+          code.toLowerCase().includes(q) ||
+          info.name.toLowerCase().includes(q) ||
+          (q === 'w' && code === 'VV')
+        );
+      });
+
+      if (matches.length === 0) {
+        dropdown.innerHTML = `
+          <div class="px-4 py-3 text-xs sm:text-sm text-slate-500 text-center">
+            No matching person found for "<strong>${escapeHtml(query)}</strong>".
+          </div>
+        `;
+        dropdown.classList.remove('hidden');
+        return;
+      }
+
+      dropdown.innerHTML = matches.map(([code, info]) => {
+        const count = getDutiesForCode(code).length;
+        return `
+          <button
+            type="button"
+            onclick="selectPerson('${escapeHtml(code)}')"
+            class="w-full text-left px-4 py-2.5 hover:bg-indigo-50/90 transition flex items-center justify-between gap-3 cursor-pointer"
+          >
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 text-xs font-mono font-bold rounded bg-slate-900 text-white">
+                  ${escapeHtml(code)}
+                </span>
+                <span class="font-semibold text-sm text-slate-900 truncate">
+                  ${escapeHtml(info.name)}
+                </span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(info.role)}</p>
+            </div>
+            <span class="shrink-0 text-xs font-semibold px-2.5 py-0.5 rounded-full ${count > 0 ? 'bg-indigo-50 text-indigo-700 border border-indigo-200' : 'bg-slate-100 text-slate-500'}">
+              ${count} ${count === 1 ? 'Duty' : 'Duties'}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      dropdown.classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // SELECT PERSON & RENDER INDIVIDUAL DUTY SLIP
+    // =========================================================================
+    function selectPerson(code) {
+      const norm = normalizeCode(code);
+      selectedCode = norm;
+      const person = resolvePerson(norm);
+
+      if (currentView !== 'individual') {
+        switchView('individual');
+      }
+
+      searchInput.value = `${person.name} (${person.code})`;
+      clearBtn.classList.remove('hidden');
+      dropdown.classList.add('hidden');
+      document.getElementById('person-select').value = person.code;
+
+      try {
+        history.replaceState(null, '', `#id=${encodeURIComponent(person.code)}`);
+      } catch (e) {}
+
+      renderIndividualDashboard(person);
+    }
+
+    function clearSelection() {
+      selectedCode = null;
+      searchInput.value = '';
+      clearBtn.classList.add('hidden');
+      dropdown.classList.add('hidden');
+      document.getElementById('person-select').value = '';
+      document.getElementById('results-section').classList.add('hidden');
+      document.getElementById('empty-state').classList.remove('hidden');
+      try {
+        history.replaceState(null, '', window.location.pathname);
+      } catch (e) {}
+    }
+
+    function renderIndividualDashboard(person) {
+      document.getElementById('empty-state').classList.add('hidden');
+      document.getElementById('results-section').classList.remove('hidden');
+
+      document.getElementById('summary-abbr').textContent = person.code;
+      document.getElementById('summary-role').textContent = person.role;
+      document.getElementById('summary-name').textContent = person.name;
+      document.getElementById('print-subtitle').textContent = `Invigilator / Coordinator: ${person.name} (${person.code}) • ${person.role}`;
+
+      const duties = getDutiesForCode(person.code);
+
+      document.getElementById('metric-total').textContent = duties.length;
+      document.getElementById('duty-count-badge').textContent = `${duties.length} ${duties.length === 1 ? 'Duty' : 'Duties'}`;
+
+      const uniqueDepts = [...new Set(duties.map(d => d.deptCode))];
+      document.getElementById('metric-depts').textContent = uniqueDepts.length > 0 ? uniqueDepts.join(', ') : 'None';
+
+      const uniqueDates = [...new Set(duties.map(d => d.date))];
+      document.getElementById('metric-dates').textContent = uniqueDates.length > 0 ? uniqueDates.join(' • ') : 'No dates assigned';
+
+      const listEl = document.getElementById('duties-list');
+
+      if (duties.length === 0) {
+        listEl.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-8 text-center">
+            <p class="text-base font-bold text-slate-800">No Invigilation Duties Assigned</p>
+            <p class="text-sm text-slate-500 mt-1">
+              <strong>${escapeHtml(person.name)} (${escapeHtml(person.code)})</strong> has 0 columns marked in the current chart.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = duties.map((slot, index) => renderDutyCard(slot, person, index)).join('');
+    }
+
+    function renderDutyCard(slot, activePerson, index) {
+      const coord = resolvePerson(slot.coordinator);
+      const roleBadge = activePerson ? getDutyRoleBadge(slot, activePerson) : null;
+      const deptPillClass = getDeptBadgeStyle(slot.deptCode);
+
+      const colleagues = (slot.invigilators || [])
+        .map(c => resolvePerson(c))
+        .filter(p => !activePerson || p.code !== activePerson.code);
+
+      const colleaguesHtml = colleagues.map(col => {
+        const isColCoord = normalizeCode(slot.coordinator) === col.code;
+        return `
+          <button
+            type="button"
+            onclick="selectPerson('${escapeHtml(col.code)}')"
+            title="Click to view ${escapeHtml(col.name)}'s duty schedule"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-indigo-50 text-slate-700 hover:text-indigo-700 border border-slate-200/80 text-xs font-medium transition cursor-pointer"
+          >
+            <span class="font-mono font-bold text-indigo-700">${escapeHtml(col.code)}</span>
+            <span>${escapeHtml(col.name)}</span>
+            ${isColCoord ? `<span class="text-[10px] font-bold px-1.5 py-0.2 rounded bg-purple-100 text-purple-800">Coord</span>` : ''}
+          </button>
+        `;
+      }).join('');
+
+      return `
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-md transition overflow-hidden print-card">
+          <!-- Top Bar: Department for Duty + Specific Subject Code -->
+          <div class="px-5 py-3 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded border text-[11px] font-mono font-bold ${deptPillClass}">
+                ${escapeHtml(slot.deptCode)}
+              </span>
+              <span class="text-xs sm:text-sm font-semibold text-slate-100">
+                ${escapeHtml(slot.deptName)}
+              </span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Subject:</span>
+              <span class="px-2.5 py-0.5 rounded-lg bg-white text-slate-950 font-mono font-extrabold text-xs sm:text-sm">
+                ${escapeHtml(slot.subjectCode)}
+              </span>
+            </div>
+          </div>
+
+          <!-- Sub-Bar: Date, Session, Exact Timing & Role -->
+          <div class="px-5 py-3 bg-slate-50 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              ${index !== null ? `
+                <span class="w-6 h-6 rounded-md bg-indigo-600 text-white text-xs font-bold flex items-center justify-center">
+                  ${index + 1}
+                </span>
+              ` : ''}
+              <div>
+                <span class="font-bold text-slate-900 text-sm sm:text-base">${escapeHtml(slot.date)}</span>
+                ${slot.day ? `<span class="text-xs sm:text-sm font-medium text-slate-500 ml-1">(${escapeHtml(slot.day)})</span>` : ''}
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              ${roleBadge ? `
+                <span class="px-2.5 py-1 rounded-full border text-xs font-bold ${roleBadge.classes}">
+                  ${escapeHtml(roleBadge.label)}
+                </span>
+              ` : ''}
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200/80 text-xs font-semibold">
+                <svg class="w-3.5 h-3.5 text-indigo-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                ${escapeHtml(slot.session)} • ${escapeHtml(slot.time)}
+              </span>
+            </div>
+          </div>
+
+          <!-- Body: Coordinator & Office Address + Colleagues -->
+          <div class="p-5 space-y-4">
+            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Course Coordinator & Office Address</p>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-purple-100 text-purple-900 font-mono text-xs font-bold">
+                    ${escapeHtml(coord.code)}
+                  </span>
+                  <span class="text-sm font-bold text-slate-900">
+                    ${escapeHtml(coord.name)}
+                  </span>
+                </div>
+                <p class="text-xs text-slate-600 font-medium pt-0.5">
+                  ${escapeHtml(coord.office)}
+                </p>
+              </div>
+
+              <div class="flex items-center gap-2 self-start sm:self-center no-print">
+                <button
+                  type="button"
+                  onclick="copyText('${escapeHtml(coord.name)} (${escapeHtml(coord.code)}) - ${escapeHtml(coord.office)}', 'Coordinator details copied!')"
+                  class="px-2.5 py-1.5 text-xs font-semibold bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 rounded-lg transition cursor-pointer"
+                >
+                  Copy Address
+                </button>
+                <button
+                  type="button"
+                  onclick="openOfficeModal('${escapeHtml(coord.code)}')"
+                  class="px-2.5 py-1.5 text-xs font-semibold bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 rounded-lg transition cursor-pointer"
+                >
+                  Edit Room
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+                ${activePerson ? `Co-Invigilators in This Exam (${colleagues.length})` : `Assigned Invigilators & Coordinator (${colleagues.length})`}
+              </p>
+              <div class="flex flex-wrap gap-1.5">
+                ${colleaguesHtml || '<span class="text-xs text-slate-400">None listed</span>'}
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // MASTER SCHEDULE VIEW
+    // =========================================================================
+    function setMasterDateFilter(dateStr) {
+      masterDateFilter = dateStr;
+      document.querySelectorAll('.date-pill').forEach(btn => {
+        const active = btn.dataset.date === dateStr;
+        btn.className = active
+          ? 'date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-900 text-white cursor-pointer'
+          : 'date-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
+      });
+      renderMasterSchedule();
+    }
+
+    function setMasterDeptFilter(deptStr) {
+      masterDeptFilter = deptStr;
+      document.querySelectorAll('.dept-pill').forEach(btn => {
+        const active = btn.dataset.dept === deptStr;
+        btn.className = active
+          ? 'dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-indigo-600 text-white cursor-pointer'
+          : 'dept-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
+      });
+      renderMasterSchedule();
+    }
+
+    function renderMasterSchedule() {
+      const kw = (document.getElementById('master-keyword-filter').value || '').trim().toLowerCase();
+      const filtered = scheduleData.filter(slot => {
+        if (masterDateFilter !== 'ALL' && slot.date !== masterDateFilter) return false;
+        if (masterDeptFilter !== 'ALL' && slot.deptCode !== masterDeptFilter) return false;
+        if (!kw) return true;
+
+        const coord = resolvePerson(slot.coordinator);
+        const invigText = (slot.invigilators || [])
+          .map(c => `${c} ${resolvePerson(c).name}`)
+          .join(' ')
+          .toLowerCase();
+
+        return (
+          slot.subjectCode.toLowerCase().includes(kw) ||
+          slot.deptCode.toLowerCase().includes(kw) ||
+          slot.deptName.toLowerCase().includes(kw) ||
+          coord.name.toLowerCase().includes(kw) ||
+          coord.code.toLowerCase().includes(kw) ||
+          invigText.includes(kw)
+        );
+      });
+
+      document.getElementById('master-result-count').textContent =
+        `Showing ${filtered.length} of ${scheduleData.length} examination columns`;
+
+      const grid = document.getElementById('master-cards-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">
+            No exam columns match your current filters.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(slot => renderDutyCard(slot, null, null)).join('');
+    }
+
+    // =========================================================================
+    // COORDINATOR OFFICE DIRECTORY MODAL
+    // =========================================================================
+    function openOfficeModal(highlightCode = null) {
+      const container = document.getElementById('office-list-body');
+      const facultyCodes = Object.keys(PERSONNEL).filter(c => PERSONNEL[c].role === 'Faculty');
+
+      container.innerHTML = facultyCodes.map(code => {
+        const info = PERSONNEL[code];
+        const currentAddr = officeDirectory[code] || "Dept. of Mathematics, SVNIT Campus, Ichchhanath, Surat - 395007";
+        const isHighlighted = highlightCode && normalizeCode(highlightCode) === code;
+
+        return `
+          <div class="p-3.5 rounded-xl border ${isHighlighted ? 'border-indigo-500 bg-indigo-50/40' : 'border-slate-200 bg-slate-50/60'} space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-slate-900 text-white font-mono text-xs font-bold">${escapeHtml(code)}</span>
+              <span class="text-sm font-bold text-slate-900">${escapeHtml(info.name)}</span>
+            </div>
+            <input
+              type="text"
+              data-office-code="${escapeHtml(code)}"
+              value="${escapeHtml(currentAddr)}"
+              class="office-input w-full px-3 py-2 bg-white border border-slate-300 rounded-lg text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('office-modal').classList.remove('hidden');
+    }
+
+    function closeOfficeModal() {
+      document.getElementById('office-modal').classList.add('hidden');
+    }
+
+    function saveOfficesFromModal() {
+      const updated = { ...officeDirectory };
+      document.querySelectorAll('.office-input').forEach(input => {
+        const code = input.dataset.officeCode;
+        if (code) {
+          updated[code] = input.value.trim();
+        }
+      });
+      saveOffices(updated);
+      closeOfficeModal();
+      if (selectedCode) {
+        renderIndividualDashboard(resolvePerson(selectedCode));
+      }
+      if (currentView === 'master') {
+        renderMasterSchedule();
+      }
+      showToast('Coordinator office addresses saved!');
+    }
+
+    function resetOffices() {
+      const fresh = JSON.parse(JSON.stringify(DEFAULT_OFFICE_DIRECTORY));
+      saveOffices(fresh);
+      openOfficeModal();
+      if (selectedCode) {
+        renderIndividualDashboard(resolvePerson(selectedCode));
+      }
+      showToast('Office addresses reset to default.');
+    }
+
+    // =========================================================================
+    // ADMIN / CHART EDITOR & GITHUB PAGES EXPORT
+    // =========================================================================
+    function openAdminModal() {
+      const coordSelect = document.getElementById('form-coord');
+      coordSelect.innerHTML = Object.entries(PERSONNEL)
+        .filter(([, info]) => info.role === 'Faculty')
+        .map(([code, info]) => `<option value="${escapeHtml(code)}">${escapeHtml(code)} — ${escapeHtml(info.name)}</option>`)
+        .join('');
+
+      document.getElementById('admin-slot-count').textContent = scheduleData.length;
+      document.getElementById('json-editor').value = JSON.stringify(scheduleData, null, 2);
+      document.getElementById('admin-modal').classList.remove('hidden');
+    }
+
+    function closeAdminModal() {
+      document.getElementById('admin-modal').classList.add('hidden');
+    }
+
+    function handleAddDuty(e) {
+      e.preventDefault();
+      const session = document.getElementById('form-session').value;
+      const time = session === 'Morning' ? '09:15 a.m. to 12:15 p.m.' : '02:30 p.m. to 05:30 p.m.';
+      const invigRaw = document.getElementById('form-invig').value;
+      const invigilators = invigRaw
+        .split(/[,;\n]+/)
+        .map(s => normalizeCode(s.trim()))
+        .filter(Boolean);
+
+      const newSlot = {
+        id: 'slot-' + (scheduleData.length + 1) + '-' + Date.now(),
+        date: document.getElementById('form-date').value.trim(),
+        day: document.getElementById('form-day').value.trim(),
+        session,
+        time,
+        deptCode: document.getElementById('form-dept-code').value.trim(),
+        deptName: document.getElementById('form-dept-name').value.trim(),
+        subjectCode: document.getElementById('form-subject').value.trim(),
+        coordinator: normalizeCode(document.getElementById('form-coord').value.trim()),
+        invigilators
+      };
+
+      const updated = [...scheduleData, newSlot];
+      saveSchedule(updated);
+      populatePersonnelDropdown();
+      document.getElementById('admin-slot-count').textContent = updated.length;
+      document.getElementById('json-editor').value = JSON.stringify(updated, null, 2);
+      document.getElementById('add-duty-form').reset();
+
+      if (selectedCode) renderIndividualDashboard(resolvePerson(selectedCode));
+      if (currentView === 'master') renderMasterSchedule();
+
+      showToast('Exam column added! Download updated index.html to publish.');
+    }
+
+    function applyJsonEditorChanges() {
+      try {
+        const parsed = JSON.parse(document.getElementById('json-editor').value);
+        if (!Array.isArray(parsed)) {
+          throw new Error('JSON must be an array of exam column objects.');
+        }
+        saveSchedule(parsed);
+        populatePersonnelDropdown();
+        document.getElementById('admin-slot-count').textContent = parsed.length;
+        if (selectedCode) renderIndividualDashboard(resolvePerson(selectedCode));
+        if (currentView === 'master') renderMasterSchedule();
+        showToast('Schedule JSON updated successfully!');
+      } catch (err) {
+        showToast('Invalid JSON: ' + err.message, true);
+      }
+    }
+
+    function resetToDefaultSchedule() {
+      const fresh = JSON.parse(JSON.stringify(DEFAULT_SCHEDULE));
+      saveSchedule(fresh);
+      populatePersonnelDropdown();
+      document.getElementById('admin-slot-count').textContent = fresh.length;
+      document.getElementById('json-editor').value = JSON.stringify(fresh, null, 2);
+      if (selectedCode) renderIndividualDashboard(resolvePerson(selectedCode));
+      if (currentView === 'master') renderMasterSchedule();
+      showToast('Restored all original CSV columns.');
+    }
+
+    function downloadUpdatedHtml() {
+      try {
+        const editorVal = JSON.parse(document.getElementById('json-editor').value);
+        if (Array.isArray(editorVal)) {
+          saveSchedule(editorVal);
+        }
+      } catch (e) {}
+
+      let fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const serializedSchedule = JSON.stringify(scheduleData, null, 6);
+      const serializedOffices = JSON.stringify(officeDirectory, null, 6);
+
+      fullHtml = fullHtml.replace(
+        /const DEFAULT_SCHEDULE = \[[\s\S]*?\];/,
+        `const DEFAULT_SCHEDULE = ${serializedSchedule};`
+      );
+      fullHtml = fullHtml.replace(
+        /const DEFAULT_OFFICE_DIRECTORY = \{[\s\S]*?\};/,
+        `const DEFAULT_OFFICE_DIRECTORY = ${serializedOffices};`
+      );
+
+      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast('Downloaded updated index.html ready for GitHub Pages!');
+    }
+
+    // =========================================================================
+    // CLIPBOARD, TOAST & ESCAPING HELPERS
+    // =========================================================================
+    function copyText(text, successMsg = 'Copied to clipboard!') {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Failed to copy text.', true);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function copyScheduleSummary() {
+      if (!selectedCode) return;
+      const person = resolvePerson(selectedCode);
+      const duties = getDutiesForCode(person.code);
+      const lines = [
+        `SVNIT End Sem Invigilation Duty Chart (Odd Semester Examination • Nov – Dec 2026)`,
+        `Personnel: ${person.name} (${person.code}) - ${person.role}`,
+        `Total Duties: ${duties.length}`,
+        `------------------------------------------------------------`
+      ];
+
+      duties.forEach((slot, i) => {
+        const coord = resolvePerson(slot.coordinator);
+        lines.push(
+          `${i + 1}. ${slot.date}${slot.day ? ' (' + slot.day + ')' : ''} | ${slot.session} (${slot.time})`,
+          `   Department: ${slot.deptName}`,
+          `   Subject Code: ${slot.subjectCode}`,
+          `   Coordinator: ${coord.name} (${coord.code})`,
+          `   Office: ${coord.office}`,
+          ``
+        );
+      });
+
+      copyText(lines.join('\n'), 'Full duty summary copied to clipboard!');
+    }
+
+    function showToast(message, isError = false) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-semibold text-white transition-all duration-300 ${
+        isError ? 'bg-rose-600' : 'bg-slate-900'
+      }`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      populatePersonnelDropdown();
+      const hash = window.location.hash;
+      if (hash && hash.startsWith('#id=')) {
+        const id = decodeURIComponent(hash.replace('#id=', ''));
+        if (id) {
+          selectPerson(id);
+        }
+      }
+    });
+  </script>
+</body>
+</html>
